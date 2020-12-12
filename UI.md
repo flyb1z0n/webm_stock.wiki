@@ -6,7 +6,7 @@
 ## Node instalation (MacOS)
 1. install nvm (Node version manager) usign brew
 ```
-brew install nvm
+> brew install nvm
 ```
 2. after installation read carefuly log and update your shell configuration
 e.g. add the following lines to `.zshrc`
@@ -16,43 +16,27 @@ export NVM_DIR="$HOME/.nvm"
 ```
 3. install nodejs using nvm
 ```
-nvm install 14.15.1
+> nvm install 14.15.1
 ```
 4. verify successful instalation by
 ```
-node -v
-```
-output should be 
-```
+> node -v
 v14.15.1
 ```
----
-
-
-// todo finish
-## install vue cli
-`npm install -g @vue/cli@4.4.6`
----
-
-## Install dependencies
+## Install vue/cli:
 ```
-node i
+npm install -g @vue/cli@4.4.6
 ```
-
-
-### Local host re-bind
+## Project setup (install dependecies)
+```
+> cd webm_stock/ui
+> npm install
+```
+### Local host configuration
 ```
 /etc/hosts
 
 127.0.0.1        local.flyb1z0n.com
-```
-
-
-
-
-## Project setup
-```
-npm install
 ```
 
 ### Compiles and hot-reloads for development
@@ -65,5 +49,5 @@ npm run serve
 npm run build
 ```
 
-### Customize configuration
+### VueJS - Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
