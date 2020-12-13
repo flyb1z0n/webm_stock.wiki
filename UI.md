@@ -41,12 +41,14 @@ npm install -g @vue/cli@4.4.6
 
 ### Compiles and hot-reloads for development
 ```
-npm run serve
+> cd ui
+> npm run serve
 ```
 
 ### Compiles and minifies for production
 ```
-npm run build
+> cd ui
+> npm run build
 ```
 
 ### VueJS - Customize configuration
