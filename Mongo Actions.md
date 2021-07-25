@@ -24,3 +24,8 @@ db.files.find({ creation_date: { $lt: new Date('2020-11-01') }})
 ```
 db.files.remove({ creation_date: { $lt: new Date('2020-11-01') }})
 ```
+
+## Remove threads older than
+```
+db.threads.remove({ creation_date: { $lt: new Date('2020-11-01') }})
+```
