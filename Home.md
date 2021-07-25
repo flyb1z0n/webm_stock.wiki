@@ -85,3 +85,9 @@ docker image prune -a
 ```
 docker exec -it docker_webm_db_1 /usr/bin/mongo
 ```
+
+&nbsp;
+**Useful links for Developers:**
+
+* [Flask documentation](https://flask.palletsprojects.com/)
+* [Flask-restx documentation](https://flask-restx.readthedocs.io/en/latest/)
