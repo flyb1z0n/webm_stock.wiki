@@ -1,0 +1,8 @@
+.DS_Store
+.idea
+.vscode
+*.code-workspace
+_venv
+*.pyc
+__pycache__
+*.iml
