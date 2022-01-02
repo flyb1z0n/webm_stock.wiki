@@ -16,16 +16,16 @@ export NVM_DIR="$HOME/.nvm"
 ```
 3. install nodejs using nvm
 ```
-> nvm install 14.15.1
+> nvm install 16.13.1
 ```
-4. verify successful instalation by
+4. verify successful installation by
 ```
 > node -v
-v14.15.1
+v16.13.1
 ```
 ## Install vue/cli:
 ```
-npm install -g @vue/cli@4.4.6
+npm install -g @vue/cli@4.5.15
 ```
 ## Project setup (install dependecies)
 ```
