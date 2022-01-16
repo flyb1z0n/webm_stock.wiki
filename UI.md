@@ -36,7 +36,7 @@ npm install -g @vue/cli@4.5.15
 ```
 /etc/hosts
 
-127.0.0.1        local.flyb1z0n.com
+127.0.0.1        local.webm.party
 ```
 
 ### Compiles and hot-reloads for development
